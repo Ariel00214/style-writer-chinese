@@ -1,0 +1,12 @@
+{
+  "name": "style-writer",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix frontend run test",
+    "start-local": "node scripts/start-local.mjs",
+    "check": "npm --prefix frontend run test && npm --prefix frontend run build"
+  }
+}
+

@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: style-writer
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt && npm ci --prefix frontend && npm run build --prefix frontend
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: MODELSCOPE_API_KEY
+        sync: false
+      - key: MODELSCOPE_MODEL
+        value: Qwen/Qwen3.8-Flash-Next
+      - key: MODELSCOPE_VISION_MODEL
+        value: Qwen/Qwen3-VL-235B-A22B-Instruct

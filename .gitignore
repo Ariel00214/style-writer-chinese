@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+backend/data/*.db
+backend/data/style_profiles.json
+backend/data/style_profiles.json.tmp
+backend/tmp/
+

@@ -1,0 +1,5 @@
+// @vitest-environment jsdom
+import'fake-indexeddb/auto';import{beforeEach,describe,expect,it}from'vitest';import{db,saveVersion}from'./db';import type{Work}from'../types';
+const make=():Work=>({id:'w1',title:'测试',sourceText:'原文',currentResult:'结果一',resultVersion:1,style:{style_id:'s1',name:'汪曾祺',source_type:'author',profile_version:1},strength:'中度',instruction:'',dirty:true,createdAt:1,updatedAt:1});
+describe('collection semantics',()=>{beforeEach(async()=>{await db.delete();await db.open()});it('does not collect an automatic draft',async()=>{const w=make();await db.drafts.put({id:'active',work:w,updatedAt:1});expect(await db.versions.count()).toBe(0);await saveVersion(w);expect(await db.versions.count()).toBe(1)});it('overwrites same work and style',async()=>{const w=make();await saveVersion(w);await saveVersion({...w,currentResult:'结果二'});expect(await db.versions.count()).toBe(1);expect((await db.versions.toArray())[0].result).toBe('结果二')});it('keeps different styles separately',async()=>{const w=make();await saveVersion(w);await saveVersion({...w,style:{...w.style!,style_id:'s2',name:'鲁迅'}});expect(await db.versions.count()).toBe(2)})});
+
