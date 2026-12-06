@@ -1,0 +1,38 @@
+{
+  "case_id": "interaction-079157a49adc1548",
+  "scope": "结果阅读呈现",
+  "selected": [
+    "翻页效果",
+    "立体书形态"
+  ],
+  "inputs": [
+    "wheel",
+    "drag"
+  ],
+  "preserve": [
+    "文本编辑",
+    "风格选择与提取",
+    "强度与额外要求",
+    "文件上传",
+    "生成、取消与失败反馈",
+    "复制、收藏、重新生成",
+    "历史记录、重命名、删除",
+    "数据导入导出",
+    "现有 API 与数据结构"
+  ],
+  "not_selected": [
+    "参考插画",
+    "参考配色",
+    "参考字体",
+    "原站品牌与文案"
+  ],
+  "implementation": [
+    "BookReader 新组件",
+    "App 结果模式切换",
+    "CSS 立体封面与翻页",
+    "窄屏单页与低动态回退"
+  ],
+  "source_status": "needs_review; only abstract rules applied; no reference assets included",
+  "user_authorization": "用户明确要求应用案例到 Ariel00214/style-writer-chinese",
+  "base_commit": "27b721c198f63d171f16e4571870386ab2e2c6f3"
+}
