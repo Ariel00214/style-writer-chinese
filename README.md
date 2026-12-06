@@ -27,3 +27,7 @@
 
 仓库根目录的 `render.yaml` 会构建前端，并由同一个 FastAPI 服务提供网页和 API。创建 Render Blueprint 后，只需在服务环境变量中填写 `MODELSCOPE_API_KEY`；不要把 `.env` 提交到 GitHub。
 
+
+## 书本阅读
+
+生成结果支持立体书阅读与文字编辑切换，提供滚轮、页边拖拽、按钮和方向键翻页。手机端单页展示，并支持减少动态效果。使用与验证范围见 [书本阅读说明](docs/stylefit-book-reader.md)。

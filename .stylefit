@@ -1,0 +1,26 @@
+{
+  "project_name": "文风修缮",
+  "framework": "react-vite",
+  "active_style": "",
+  "active_interactions": [
+    "interaction-079157a49adc1548"
+  ],
+  "target_routes": [
+    "/"
+  ],
+  "protected_features": [
+    "文本编辑",
+    "风格选择与提取",
+    "强度与额外要求",
+    "文件上传",
+    "生成、取消与失败反馈",
+    "复制、收藏、重新生成",
+    "历史记录、重命名、删除",
+    "数据导入导出",
+    "现有 API 与数据结构"
+  ],
+  "breakpoints": [
+    "desktop",
+    "mobile"
+  ]
+}
